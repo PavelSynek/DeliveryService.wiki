@@ -8,3 +8,6 @@ Create a system for management of deliveries for a delivery service. Each delive
 
 ###  Use case diagram:
 ![useCase](http://i.imgur.com/mhNhzH7.jpg)
+
+###  Class diagram:
+![classDiagram](http://i.imgur.com/Ruk1uvO.png)
